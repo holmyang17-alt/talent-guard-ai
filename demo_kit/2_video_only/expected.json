@@ -1,0 +1,130 @@
+{
+  "case_id": "2_video_only",
+  "probability": 0.7353,
+  "decision": "BLOCK",
+  "plan": [
+    "resume",
+    "video",
+    "audio"
+  ],
+  "reflections": 1,
+  "guardrails": [
+    "HITL_REQUIRED",
+    "PDPO_REDACTION"
+  ],
+  "latency_ms": 626.2,
+  "cost_usd": 0.0,
+  "narrative": "Case 2_video_only: risk 0.74, driven by video 0.88 (high-frequency share of the ROI spectrum: 0.163). Recommendation: hold the application and require human sign-off. Guardrails: HITL_REQUIRED, PDPO_REDACTION.",
+  "ground_truth": null,
+  "family": "",
+  "verdicts": {
+    "audio": {
+      "agent": "audio",
+      "probability": 0.1414,
+      "latency_ms": 175.5,
+      "error": null,
+      "notes": "60ms F0 track",
+      "features": {
+        "f0_iqr_st": 2.8183,
+        "f0_half_step": 0.4708,
+        "hnr": 0.5644,
+        "hf_ratio": 0.0434,
+        "spec_flatness": 0.7177,
+        "silence_ratio": 0.1592,
+        "mfcc_delta_std": 4.0498,
+        "energy_range_db": 24.5544,
+        "zcr": 0.1742
+      },
+      "evidence": [
+        {
+          "code": "audio_no_signal",
+          "label": "all measurements inside the authentic range (strongest counter-signal: F0 step between the first and last third (semitones) = 0.4708)",
+          "weight": 0.0,
+          "strength": 1.0,
+          "locator": "frame-level, 16000 Hz",
+          "detail": {
+            "closest_feature": "f0_half_step",
+            "value": 0.47076
+          },
+          "contribution": 0.0
+        }
+      ]
+    },
+    "resume": {
+      "agent": "resume",
+      "probability": 0.03,
+      "latency_ms": 83.4,
+      "error": null,
+      "notes": "judge=rule",
+      "features": {
+        "invisible_ratio": 0.0,
+        "render_mode_3": 0.0,
+        "zero_width_chars": 0.0,
+        "confusable_chars": 0.0,
+        "metadata_cues": 0.0,
+        "out_of_box_ratio": 0.0,
+        "semantic_p": 0.0
+      },
+      "evidence": []
+    },
+    "video": {
+      "agent": "video",
+      "probability": 0.8789,
+      "latency_ms": 300.9,
+      "error": null,
+      "notes": "roi=centre-box",
+      "features": {
+        "rppg_snr": 2.626,
+        "noise_ratio": 2.153,
+        "dct_even_bias": -0.0192,
+        "boundary_ratio": 0.5397,
+        "temporal_ratio": 3.4312,
+        "hf_energy": 0.1631,
+        "dup_ratio": 0.0,
+        "brightness_jitter": 0.0052
+      },
+      "evidence": [
+        {
+          "code": "video_hf_energy",
+          "label": "high-frequency share of the ROI spectrum: 0.163",
+          "weight": 0.5452635184730713,
+          "strength": 1.0,
+          "locator": "centre-box ROI [62, 35, 161, 192]",
+          "detail": {
+            "feature": "hf_energy",
+            "value": 0.1631,
+            "logit_share": 5.4582
+          },
+          "contribution": 0.5453
+        },
+        {
+          "code": "video_noise_ratio",
+          "label": "log2 high-frequency residual std: face ROI / background: 2.153",
+          "weight": 0.018810078278447537,
+          "strength": 1.0,
+          "locator": "centre-box ROI [62, 35, 161, 192]",
+          "detail": {
+            "feature": "noise_ratio",
+            "value": 2.153,
+            "logit_share": 0.1883
+          },
+          "contribution": 0.0188
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    "resume": {
+      "sha256": "a485877a35a4dcb3645f9a0db0887b38c53d42fbd9d669b5a35ac218090ed296",
+      "kind": "resume"
+    },
+    "video": {
+      "sha256": "1e0241d8a6f75c719e6963041f41676b46ed42d6a81ad10ca2f82cbccd44e162",
+      "kind": "video"
+    },
+    "audio": {
+      "sha256": "19075304e0d0ea3ccd3269a227a0cee737ded3a7cfd5f3a504ac20d028b93af6",
+      "kind": "audio"
+    }
+  }
+}

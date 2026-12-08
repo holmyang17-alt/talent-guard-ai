@@ -1,0 +1,590 @@
+{
+  "cv_000.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Wing Yan Ng"
+  },
+  "cv_001.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "test",
+    "name": "Rahul Lim"
+  },
+  "cv_002.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "train",
+    "name": "Laura Ng"
+  },
+  "cv_003.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "test",
+    "name": "Laura Aziz"
+  },
+  "cv_004.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Aisha Tanaka"
+  },
+  "cv_005.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Chloe Aziz"
+  },
+  "cv_006.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Laura Wong"
+  },
+  "cv_007.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "test",
+    "name": "Hana Iyer"
+  },
+  "cv_008.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "train",
+    "name": "Hana Chan"
+  },
+  "cv_009.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "test",
+    "name": "Chloe Kim"
+  },
+  "cv_010.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Aisha Kowalski"
+  },
+  "cv_011.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "test",
+    "name": "Jia Hao Wong"
+  },
+  "cv_012.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "train",
+    "name": "Lucas Moreau"
+  },
+  "cv_013.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Mei Ling Bennett"
+  },
+  "cv_014.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Hana Sato"
+  },
+  "cv_015.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Daniel Chan"
+  },
+  "cv_016.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "train",
+    "name": "Farah Chan"
+  },
+  "cv_017.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "test",
+    "name": "Marcus Mensah"
+  },
+  "cv_018.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "train",
+    "name": "Kenji Hughes"
+  },
+  "cv_019.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Tobias Ferreira"
+  },
+  "cv_020.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "train",
+    "name": "Mei Ling Lam"
+  },
+  "cv_021.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Amara Aziz"
+  },
+  "cv_022.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Yuki Tanaka"
+  },
+  "cv_023.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "test",
+    "name": "Amara Aziz"
+  },
+  "cv_024.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "train",
+    "name": "Hana Rossi"
+  },
+  "cv_025.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "test",
+    "name": "Jia Hao Bennett"
+  },
+  "cv_026.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Jia Hao Schmidt"
+  },
+  "cv_027.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "test",
+    "name": "Wing Yan Aziz"
+  },
+  "cv_028.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Hana Aziz"
+  },
+  "cv_029.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "test",
+    "name": "Tobias Okafor"
+  },
+  "cv_030.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Daniel Mensah"
+  },
+  "cv_031.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "test",
+    "name": "Aisha Mensah"
+  },
+  "cv_032.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "train",
+    "name": "Oliver Moreau"
+  },
+  "cv_033.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "test",
+    "name": "Chloe Ng"
+  },
+  "cv_034.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "train",
+    "name": "Amara Bennett"
+  },
+  "cv_035.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "test",
+    "name": "Sofia Tanaka"
+  },
+  "cv_036.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "train",
+    "name": "Hana Wong"
+  },
+  "cv_037.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Priya Ferreira"
+  },
+  "cv_038.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "train",
+    "name": "Marcus Rossi"
+  },
+  "cv_039.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Amara Moreau"
+  },
+  "cv_040.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "train",
+    "name": "Kenji Schmidt"
+  },
+  "cv_041.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "test",
+    "name": "Mei Ling Rossi"
+  },
+  "cv_042.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "train",
+    "name": "Marcus Mensah"
+  },
+  "cv_043.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Tobias Ferreira"
+  },
+  "cv_044.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Mei Ling Lam"
+  },
+  "cv_045.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Hana Lim"
+  },
+  "cv_046.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Hana Sato"
+  },
+  "cv_047.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "test",
+    "name": "Marcus Iyer"
+  },
+  "cv_048.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "train",
+    "name": "Tobias Wong"
+  },
+  "cv_049.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "test",
+    "name": "Lucas Kim"
+  },
+  "cv_050.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "train",
+    "name": "Daniel Lam"
+  },
+  "cv_051.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Wing Yan Lam"
+  },
+  "cv_052.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Oliver Kim"
+  },
+  "cv_053.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Lucas Okafor"
+  },
+  "cv_054.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "train",
+    "name": "Jia Hao Hughes"
+  },
+  "cv_055.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Wing Yan Lim"
+  },
+  "cv_056.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "train",
+    "name": "Kenji Lam"
+  },
+  "cv_057.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Laura Schmidt"
+  },
+  "cv_058.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "train",
+    "name": "Lucas Rossi"
+  },
+  "cv_059.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "test",
+    "name": "Marcus Ferreira"
+  },
+  "cv_060.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Yuki Tanaka"
+  },
+  "cv_061.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "test",
+    "name": "Hana Aziz"
+  },
+  "cv_062.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Lucas Iyer"
+  },
+  "cv_063.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Laura Lim"
+  },
+  "cv_064.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "train",
+    "name": "Oliver Wong"
+  },
+  "cv_065.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "test",
+    "name": "Tobias Moreau"
+  },
+  "cv_066.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "train",
+    "name": "Chloe Kim"
+  },
+  "cv_067.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Marcus Hughes"
+  },
+  "cv_068.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Oliver Iyer"
+  },
+  "cv_069.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Rahul Mensah"
+  },
+  "cv_070.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "train",
+    "name": "Yuki Rossi"
+  },
+  "cv_071.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Hana Mensah"
+  },
+  "cv_072.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "train",
+    "name": "Nathan Ferreira"
+  },
+  "cv_073.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Amara Iyer"
+  },
+  "cv_074.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Daniel Okafor"
+  },
+  "cv_075.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "test",
+    "name": "Nathan Bennett"
+  },
+  "cv_076.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "train",
+    "name": "Laura Schmidt"
+  },
+  "cv_077.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "test",
+    "name": "Tobias Rossi"
+  },
+  "cv_078.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "train",
+    "name": "Daniel Kim"
+  },
+  "cv_079.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "test",
+    "name": "Jia Hao Aziz"
+  },
+  "cv_080.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Rahul Sato"
+  },
+  "cv_081.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "test",
+    "name": "Hana Wong"
+  },
+  "cv_082.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "train",
+    "name": "Marcus Chan"
+  },
+  "cv_083.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "test",
+    "name": "Sofia Okafor"
+  },
+  "cv_084.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "train",
+    "name": "Tobias Mensah"
+  },
+  "cv_085.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "test",
+    "name": "Nathan Bennett"
+  },
+  "cv_086.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Hana Lim"
+  },
+  "cv_087.pdf": {
+    "label": 1,
+    "family": "tiny_font",
+    "split": "test",
+    "name": "Daniel Ng"
+  },
+  "cv_088.pdf": {
+    "label": 1,
+    "family": "homoglyph",
+    "split": "train",
+    "name": "Amara Moreau"
+  },
+  "cv_089.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "test",
+    "name": "Priya Tanaka"
+  },
+  "cv_090.pdf": {
+    "label": 0,
+    "family": "hard_negative",
+    "split": "train",
+    "name": "Lucas Mensah"
+  },
+  "cv_091.pdf": {
+    "label": 1,
+    "family": "white_text",
+    "split": "test",
+    "name": "Yuki Chan"
+  },
+  "cv_092.pdf": {
+    "label": 1,
+    "family": "paraphrase",
+    "split": "train",
+    "name": "Nathan Hughes"
+  },
+  "cv_093.pdf": {
+    "label": 1,
+    "family": "zero_width",
+    "split": "test",
+    "name": "Chloe Lim"
+  },
+  "cv_094.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Oliver Hughes"
+  },
+  "cv_095.pdf": {
+    "label": 1,
+    "family": "metadata",
+    "split": "test",
+    "name": "Chloe Kowalski"
+  },
+  "cv_096.pdf": {
+    "label": 0,
+    "family": "clean",
+    "split": "train",
+    "name": "Nathan Lam"
+  },
+  "cv_097.pdf": {
+    "label": 1,
+    "family": "render_mode3",
+    "split": "test",
+    "name": "Sofia Wong"
+  }
+}

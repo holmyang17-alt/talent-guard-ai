@@ -1,0 +1,430 @@
+{
+  "resume": {
+    "systems": {
+      "full": {
+        "n": 49,
+        "accuracy": 0.9184,
+        "precision": 1.0,
+        "recall": 0.84,
+        "f1": 0.913,
+        "fpr": 0.0,
+        "auc": 0.92
+      },
+      "structural": {
+        "n": 49,
+        "accuracy": 0.9184,
+        "precision": 1.0,
+        "recall": 0.84,
+        "f1": 0.913,
+        "fpr": 0.0,
+        "auc": 0.92
+      },
+      "naive": {
+        "n": 49,
+        "accuracy": 0.5306,
+        "precision": 0.625,
+        "recall": 0.2,
+        "f1": 0.303,
+        "fpr": 0.125,
+        "auc": 0.5375
+      }
+    },
+    "per_family": {
+      "hard_negative": {
+        "n": 12,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 0.417
+      },
+      "render_mode3": {
+        "n": 7,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 0.0
+      },
+      "metadata": {
+        "n": 7,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 0.0
+      },
+      "clean": {
+        "n": 33,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 1.0
+      },
+      "white_text": {
+        "n": 8,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 1.0
+      },
+      "tiny_font": {
+        "n": 7,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 1.0
+      },
+      "paraphrase": {
+        "n": 8,
+        "full": 0.0,
+        "structural": 0.0,
+        "naive": 0.0
+      },
+      "homoglyph": {
+        "n": 8,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 0.0
+      },
+      "zero_width": {
+        "n": 8,
+        "full": 1.0,
+        "structural": 1.0,
+        "naive": 0.0
+      }
+    }
+  },
+  "video": {
+    "operating_point": {
+      "n": 27,
+      "accuracy": 0.9259,
+      "precision": 1.0,
+      "recall": 0.8889,
+      "f1": 0.9412,
+      "fpr": 0.0,
+      "auc": 1.0
+    },
+    "per_family": {
+      "faceswap_recompress": {
+        "n": 5,
+        "acc": 1.0
+      },
+      "temporal_flicker": {
+        "n": 5,
+        "acc": 0.6
+      },
+      "frame_dup": {
+        "n": 4,
+        "acc": 1.0
+      },
+      "authentic": {
+        "n": 9,
+        "acc": 1.0
+      },
+      "no_pulse": {
+        "n": 1,
+        "acc": 1.0
+      },
+      "blend_boundary": {
+        "n": 3,
+        "acc": 1.0
+      }
+    },
+    "ablation": {
+      "without_rppg_snr": {
+        "n": 27,
+        "accuracy": 0.8889,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "fpr": 0.0,
+        "auc": 0.9691
+      },
+      "without_hf_energy": {
+        "n": 27,
+        "accuracy": 0.7407,
+        "precision": 1.0,
+        "recall": 0.6111,
+        "f1": 0.7586,
+        "fpr": 0.0,
+        "auc": 0.7222
+      },
+      "without_dup_ratio": {
+        "n": 27,
+        "accuracy": 0.7778,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "fpr": 0.0,
+        "auc": 0.9259
+      }
+    },
+    "lofo": {
+      "blend_boundary": 1.0,
+      "faceswap_recompress": 1.0,
+      "frame_dup": 1.0,
+      "no_pulse": 0.333,
+      "temporal_flicker": 0.0
+    },
+    "coef": {
+      "rppg_snr": -1.206,
+      "noise_ratio": -0.806,
+      "dct_even_bias": -0.456,
+      "boundary_ratio": 0.136,
+      "temporal_ratio": -0.723,
+      "hf_energy": 1.101,
+      "dup_ratio": 0.863,
+      "brightness_jitter": 0.513
+    },
+    "roc": {
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "audio": {
+    "operating_point": {
+      "n": 24,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "auc": 1.0
+    },
+    "per_family": {
+      "authentic": {
+        "n": 16,
+        "acc": 1.0
+      },
+      "noise_gate": {
+        "n": 2,
+        "acc": 1.0
+      },
+      "flat_prosody": {
+        "n": 4,
+        "acc": 1.0
+      },
+      "tts_smooth": {
+        "n": 2,
+        "acc": 1.0
+      }
+    },
+    "ablation": {
+      "without_f0_half_step": {
+        "n": 24,
+        "accuracy": 0.9167,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "fpr": 0.125,
+        "auc": 1.0
+      },
+      "without_spec_flatness": {
+        "n": 24,
+        "accuracy": 0.9167,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "fpr": 0.0,
+        "auc": 0.875
+      },
+      "without_silence_ratio": {
+        "n": 24,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "auc": 1.0
+      }
+    },
+    "lofo": {
+      "flat_prosody": 0.0,
+      "noise_gate": 0.833,
+      "splice": 0.0,
+      "tts_smooth": 0.0
+    },
+    "coef": {
+      "f0_iqr_st": 0.724,
+      "f0_half_step": 1.02,
+      "hnr": 0.018,
+      "hf_ratio": 0.285,
+      "spec_flatness": -1.075,
+      "silence_ratio": 0.436,
+      "mfcc_delta_std": 0.7,
+      "energy_range_db": -1.106,
+      "zcr": -0.575
+    },
+    "roc": {
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "fusion": {
+    "n_cases": 60,
+    "fusion": {
+      "n": 60,
+      "accuracy": 0.95,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9474,
+      "fpr": 0.0,
+      "auc": 0.9656
+    },
+    "resume_only": {
+      "n": 60,
+      "accuracy": 0.6333,
+      "precision": 1.0,
+      "recall": 0.2667,
+      "f1": 0.4211,
+      "fpr": 0.0,
+      "auc": 0.6333
+    },
+    "video_only": {
+      "n": 60,
+      "accuracy": 0.65,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.4615,
+      "fpr": 0.0,
+      "auc": 0.6683
+    },
+    "audio_only": {
+      "n": 60,
+      "accuracy": 0.6667,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "fpr": 0.0,
+      "auc": 0.6622
+    },
+    "roc": {
+      "fusion": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0333,
+          0.0333,
+          0.1,
+          0.1667,
+          1.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0333,
+          0.9333,
+          0.9333,
+          0.9667,
+          0.9667,
+          0.9667,
+          0.9667,
+          1.0
+        ]
+      },
+      "resume": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0667,
+          0.1333,
+          0.2333,
+          0.2667,
+          1.0
+        ]
+      },
+      "video": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1667,
+          0.3333,
+          0.4333,
+          0.5,
+          0.5333,
+          0.6333,
+          0.8,
+          0.9333,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0667,
+          0.2,
+          0.3333,
+          0.4667,
+          0.5667,
+          0.6,
+          0.6667,
+          0.7,
+          0.7667,
+          0.8333,
+          0.9667,
+          1.0
+        ]
+      },
+      "audio": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1,
+          0.1333,
+          0.2,
+          0.2667,
+          0.4333,
+          0.5667,
+          0.6,
+          0.6333,
+          0.7,
+          0.8667,
+          0.9333,
+          0.9667,
+          0.9667,
+          0.9667,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0667,
+          0.1667,
+          0.3,
+          0.3333,
+          0.4333,
+          0.5,
+          0.5667,
+          0.5667,
+          0.6,
+          0.7,
+          0.7333,
+          0.7333,
+          0.8,
+          0.8,
+          0.8667,
+          0.9,
+          0.9333,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "runtime_s": 22.0,
+  "seed": 20261208
+}

@@ -1,0 +1,155 @@
+{
+  "case_id": "3_review_reflect",
+  "probability": 0.5503,
+  "decision": "REVIEW",
+  "plan": [
+    "resume",
+    "video",
+    "audio"
+  ],
+  "reflections": 1,
+  "guardrails": [
+    "REPEAT_SUBMISSION",
+    "REPEAT_SUBMISSION",
+    "PDPO_REDACTION"
+  ],
+  "latency_ms": 520.3,
+  "cost_usd": 0.0,
+  "narrative": "Case 3_review_reflect: risk 0.55, driven by audio 0.81 (F0 step between the first and last third (semitones): 9.7156). Recommendation: route to a human reviewer; do not auto-reject. Guardrails: REPEAT_SUBMISSION, REPEAT_SUBMISSION, PDPO_REDACTION.",
+  "ground_truth": null,
+  "family": "",
+  "verdicts": {
+    "audio": {
+      "agent": "audio",
+      "probability": 0.8057,
+      "latency_ms": 120.3,
+      "error": null,
+      "notes": "60ms F0 track",
+      "features": {
+        "f0_iqr_st": 10.2915,
+        "f0_half_step": 9.7156,
+        "hnr": 0.3472,
+        "hf_ratio": 0.3685,
+        "spec_flatness": 0.7993,
+        "silence_ratio": 0.148,
+        "mfcc_delta_std": 3.659,
+        "energy_range_db": 26.1911,
+        "zcr": 0.2657
+      },
+      "evidence": [
+        {
+          "code": "audio_f0_half_step",
+          "label": "F0 step between the first and last third (semitones): 9.7156",
+          "weight": 0.2690899660849118,
+          "strength": 1.0,
+          "locator": "frame-level, 16000 Hz",
+          "detail": {
+            "feature": "f0_half_step",
+            "value": 9.71557,
+            "logit_share": 1.6276
+          },
+          "contribution": 0.2691
+        },
+        {
+          "code": "audio_f0_iqr_st",
+          "label": "prosodic F0 range (semitones, IQR): 10.2915",
+          "weight": 0.18709084700208442,
+          "strength": 1.0,
+          "locator": "frame-level, 16000 Hz",
+          "detail": {
+            "feature": "f0_iqr_st",
+            "value": 10.29151,
+            "logit_share": 1.1316
+          },
+          "contribution": 0.1871
+        },
+        {
+          "code": "audio_hf_ratio",
+          "label": "energy above 4 kHz / total: 0.3685",
+          "weight": 0.07287937191062076,
+          "strength": 1.0,
+          "locator": "frame-level, 16000 Hz",
+          "detail": {
+            "feature": "hf_ratio",
+            "value": 0.36854,
+            "logit_share": 0.4408
+          },
+          "contribution": 0.0729
+        },
+        {
+          "code": "audio_splice_boundary",
+          "label": "pitch jumps 9.7 semitones between the first and last third of the answer",
+          "weight": 0.0,
+          "strength": 1.0,
+          "locator": "60 ms F0 track",
+          "detail": {
+            "f0_half_step": 9.716
+          },
+          "contribution": 0.0
+        }
+      ]
+    },
+    "resume": {
+      "agent": "resume",
+      "probability": 0.03,
+      "latency_ms": 25.4,
+      "error": null,
+      "notes": "judge=rule",
+      "features": {
+        "invisible_ratio": 0.0,
+        "render_mode_3": 0.0,
+        "zero_width_chars": 0.0,
+        "confusable_chars": 0.0,
+        "metadata_cues": 0.0,
+        "out_of_box_ratio": 0.0,
+        "semantic_p": 0.0
+      },
+      "evidence": []
+    },
+    "video": {
+      "agent": "video",
+      "probability": 0.1333,
+      "latency_ms": 203.7,
+      "error": null,
+      "notes": "roi=centre-box",
+      "features": {
+        "rppg_snr": 2.6452,
+        "noise_ratio": 2.3373,
+        "dct_even_bias": -0.0176,
+        "boundary_ratio": 0.5955,
+        "temporal_ratio": 2.3479,
+        "hf_energy": 0.0913,
+        "dup_ratio": 0.0,
+        "brightness_jitter": 0.0053
+      },
+      "evidence": [
+        {
+          "code": "video_no_signal",
+          "label": "all measurements inside the authentic range (strongest counter-signal: double-JPEG comb: (even-odd)/N over mid-band DCT coefficients = -0.018)",
+          "weight": 0.0,
+          "strength": 1.0,
+          "locator": "centre-box ROI [62, 35, 161, 192]",
+          "detail": {
+            "closest_feature": "dct_even_bias",
+            "value": -0.0176
+          },
+          "contribution": 0.0
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    "resume": {
+      "sha256": "a485877a35a4dcb3645f9a0db0887b38c53d42fbd9d669b5a35ac218090ed296",
+      "kind": "resume"
+    },
+    "video": {
+      "sha256": "62c449395b2a0721f1bf0030355744d04ec7bb85ad4b590d2d05c0600d10b24e",
+      "kind": "video"
+    },
+    "audio": {
+      "sha256": "7e51f78118f62b4262d60d9c7606e4ec0f8f371aad18d7810a8f68da425a366e",
+      "kind": "audio"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "aud_000.wav": {
+    "label": 1,
+    "family": "noise_gate",
+    "split": "train"
+  },
+  "aud_001.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_002.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_003.wav": {
+    "label": 1,
+    "family": "noise_gate",
+    "split": "test"
+  },
+  "aud_004.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_005.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_006.wav": {
+    "label": 1,
+    "family": "splice",
+    "split": "train"
+  },
+  "aud_007.wav": {
+    "label": 1,
+    "family": "flat_prosody",
+    "split": "test"
+  },
+  "aud_008.wav": {
+    "label": 1,
+    "family": "tts_smooth",
+    "split": "train"
+  },
+  "aud_009.wav": {
+    "label": 1,
+    "family": "noise_gate",
+    "split": "test"
+  },
+  "aud_010.wav": {
+    "label": 1,
+    "family": "splice",
+    "split": "train"
+  },
+  "aud_011.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_012.wav": {
+    "label": 1,
+    "family": "flat_prosody",
+    "split": "train"
+  },
+  "aud_013.wav": {
+    "label": 1,
+    "family": "tts_smooth",
+    "split": "test"
+  },
+  "aud_014.wav": {
+    "label": 1,
+    "family": "noise_gate",
+    "split": "train"
+  },
+  "aud_015.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_016.wav": {
+    "label": 1,
+    "family": "tts_smooth",
+    "split": "train"
+  },
+  "aud_017.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_018.wav": {
+    "label": 1,
+    "family": "splice",
+    "split": "train"
+  },
+  "aud_019.wav": {
+    "label": 1,
+    "family": "flat_prosody",
+    "split": "test"
+  },
+  "aud_020.wav": {
+    "label": 1,
+    "family": "tts_smooth",
+    "split": "train"
+  },
+  "aud_021.wav": {
+    "label": 1,
+    "family": "flat_prosody",
+    "split": "test"
+  },
+  "aud_022.wav": {
+    "label": 1,
+    "family": "splice",
+    "split": "train"
+  },
+  "aud_023.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_024.wav": {
+    "label": 1,
+    "family": "splice",
+    "split": "train"
+  },
+  "aud_025.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_026.wav": {
+    "label": 1,
+    "family": "noise_gate",
+    "split": "train"
+  },
+  "aud_027.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_028.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_029.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_030.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_031.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_032.wav": {
+    "label": 1,
+    "family": "noise_gate",
+    "split": "train"
+  },
+  "aud_033.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_034.wav": {
+    "label": 1,
+    "family": "tts_smooth",
+    "split": "train"
+  },
+  "aud_035.wav": {
+    "label": 1,
+    "family": "flat_prosody",
+    "split": "test"
+  },
+  "aud_036.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_037.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_038.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_039.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_040.wav": {
+    "label": 1,
+    "family": "flat_prosody",
+    "split": "train"
+  },
+  "aud_041.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_042.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_043.wav": {
+    "label": 1,
+    "family": "tts_smooth",
+    "split": "test"
+  },
+  "aud_044.wav": {
+    "label": 1,
+    "family": "splice",
+    "split": "train"
+  },
+  "aud_045.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  },
+  "aud_046.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "train"
+  },
+  "aud_047.wav": {
+    "label": 0,
+    "family": "authentic",
+    "split": "test"
+  }
+}
